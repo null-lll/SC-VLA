@@ -1,0 +1,103 @@
+{
+  "suite": "libero_goal",
+  "task": 0,
+  "start": 20,
+  "mode": "combined",
+  "server": {
+    "action_dimension": 7,
+    "action_horizon": 10,
+    "dataset": {
+      "dataset_entry": "libero_wo_ecot_pt",
+      "dataset_path": "C:\\Users\\Aover\\Desktop\\VLA\\upstream\\VLA-Delta\\stats\\demo_libero",
+      "dataset_type": "vla",
+      "resolved_adapter": "lerobot_v2",
+      "task_key": "task",
+      "target_text_field": null,
+      "loss_requirements": [
+        "images",
+        "task",
+        "state",
+        "actions",
+        "stats"
+      ],
+      "camera_keys": [
+        "observation.images.image",
+        "observation.images.image2"
+      ],
+      "grounding_camera_keys": [],
+      "state_key": "observation.state",
+      "action_key": "action",
+      "state_dimension": 8,
+      "action_dimension": 7,
+      "action_horizon": 10,
+      "stats_file": "C:\\Users\\Aover\\Desktop\\VLA\\upstream\\VLA-Delta\\stats\\demo_libero\\meta\\stats.json",
+      "stats_key": "dataset_meta.stats",
+      "stats_sha256": "1235edcd2591ff206661157d5374e76890aeabcbe2b2240830c4c04b232baee0",
+      "state_q01": [
+        -0.3991248905658722,
+        -0.2688351273536682,
+        0.03826696425676346,
+        1.508958101272583,
+        -2.7197911739349365,
+        -1.0805085897445679,
+        0.0017423711251467466,
+        -0.04002561420202255
+      ],
+      "state_q99": [
+        0.13556525111198425,
+        0.33566486835479736,
+        1.2706660032272339,
+        3.277346134185791,
+        2.406111240386963,
+        0.5977716445922852,
+        0.04031316190958023,
+        -0.00177810771856457
+      ],
+      "action_q01": [
+        -0.7044642567634583,
+        -0.8008928298950195,
+        -0.9375,
+        -0.11464285850524902,
+        -0.1639285683631897,
+        -0.2239285707473755,
+        -1.0
+      ],
+      "action_q99": [
+        0.9375,
+        0.8678571581840515,
+        0.9375,
+        0.13178572058677673,
+        0.19285714626312256,
+        0.335357129573822,
+        1.0
+      ],
+      "normalization": "quantile",
+      "sample_ratio": 1.0,
+      "training_eligibility": {
+        "exists": false,
+        "used": false,
+        "source": "unavailable_in_release"
+      },
+      "data_version": null,
+      "observation_contract": {
+        "version": 1,
+        "window_size": 1,
+        "history_order": "frame_major_oldest_to_current",
+        "history_stride": "previous_policy_execution_horizon"
+      },
+      "vision_input_contract": null,
+      "sidecar_sha256": null,
+      "canonical_schema": null
+    },
+    "geometry_fields": [
+      "tip_xyz",
+      "estimated_pose",
+      "nominal"
+    ]
+  },
+  "seed": 7,
+  "yaw_deg": 5.0,
+  "camera_x_m": 0.015,
+  "poses": null,
+  "chunk": 10
+}

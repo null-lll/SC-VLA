@@ -1,0 +1,9 @@
+{
+  "expected": 3,
+  "completed": 3,
+  "successes": 2,
+  "errors": 0,
+  "complete": true,
+  "success_rate": 0.6666666666666666,
+  "status": "complete"
+}

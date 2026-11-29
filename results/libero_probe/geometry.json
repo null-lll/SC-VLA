@@ -1,0 +1,35 @@
+[
+  {
+    "seed": 8,
+    "bank_points": 249,
+    "frames": 32,
+    "median_matches": 21.0,
+    "accepted": 32,
+    "nominal_deg": 5.000000000000001,
+    "nominal_mm": 15.000000000000028,
+    "estimated_deg": 0.7535884897681805,
+    "estimated_mm": 7.66382882534921
+  },
+  {
+    "seed": 9,
+    "bank_points": 249,
+    "frames": 32,
+    "median_matches": 22.0,
+    "accepted": 32,
+    "nominal_deg": 5.000000000000001,
+    "nominal_mm": 15.000000000000028,
+    "estimated_deg": 0.20131573452255117,
+    "estimated_mm": 6.150460705987351
+  },
+  {
+    "seed": 10,
+    "bank_points": 249,
+    "frames": 32,
+    "median_matches": 28.0,
+    "accepted": 32,
+    "nominal_deg": 5.000000000000001,
+    "nominal_mm": 15.000000000000028,
+    "estimated_deg": 0.9829052593384724,
+    "estimated_mm": 16.362575461718276
+  }
+]

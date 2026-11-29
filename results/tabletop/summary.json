@@ -1,0 +1,437 @@
+{
+  "nominal": {
+    "fixed": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 1.0,
+      "median_terminal_mm": 2.37755297942272,
+      "median_camera_deg": 6.495984713865827e-15,
+      "median_camera_mm": 3.3306690738754696e-13,
+      "median_mean_flow_px": 2.73661265164263e-14,
+      "median_solve_p50_ms": 0.00030000046535860747
+    },
+    "anchor": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 1.0,
+      "median_terminal_mm": 2.3314546000970564,
+      "median_camera_deg": 0.4873486232357064,
+      "median_camera_mm": 9.083397026390202,
+      "median_mean_flow_px": 0.02067831702826001,
+      "median_solve_p50_ms": 0.8255249995272607
+    },
+    "motion": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 1.0,
+      "median_terminal_mm": 2.37755297942272,
+      "median_camera_deg": 6.495984713865827e-15,
+      "median_camera_mm": 3.3306690738754696e-13,
+      "median_mean_flow_px": 2.73661265164263e-14,
+      "median_solve_p50_ms": 2.7125999995405436
+    },
+    "combined": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 1.0,
+      "median_terminal_mm": 2.377102281084298,
+      "median_camera_deg": 0.4980517800323335,
+      "median_camera_mm": 8.2090043591725,
+      "median_mean_flow_px": 0.02091303960735898,
+      "median_solve_p50_ms": 0.8578250017308164
+    },
+    "oracle": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 1.0,
+      "median_terminal_mm": 2.37755297942272,
+      "median_camera_deg": 0.0,
+      "median_camera_mm": 0.0,
+      "median_mean_flow_px": 0.0,
+      "median_solve_p50_ms": 0.00030000046535860747
+    }
+  },
+  "small": {
+    "fixed": {
+      "episodes": 32,
+      "successes": 25,
+      "success_rate": 0.78125,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 0,
+      "first_lock_median_if_locked": null,
+      "median_terminal_mm": 12.543881569784869,
+      "median_camera_deg": 4.999603296654539,
+      "median_camera_mm": 96.60480861098833,
+      "median_mean_flow_px": 0.267481171078749,
+      "median_solve_p50_ms": 0.00030000046535860747
+    },
+    "anchor": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.21875,
+      "paired_bootstrap_95": [
+        0.09375,
+        0.375
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 1.0,
+      "median_terminal_mm": 3.0834227196924466,
+      "median_camera_deg": 0.39242360571204205,
+      "median_camera_mm": 7.365872650150438,
+      "median_mean_flow_px": 0.033375511978388984,
+      "median_solve_p50_ms": 0.8235999994212762
+    },
+    "motion": {
+      "episodes": 32,
+      "successes": 25,
+      "success_rate": 0.78125,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 0,
+      "first_lock_median_if_locked": null,
+      "median_terminal_mm": 12.543881569784869,
+      "median_camera_deg": 4.999603296654539,
+      "median_camera_mm": 96.60480861098833,
+      "median_mean_flow_px": 0.267481171078749,
+      "median_solve_p50_ms": 2.7699500005837763
+    },
+    "combined": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.21875,
+      "paired_bootstrap_95": [
+        0.09375,
+        0.375
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 1.0,
+      "median_terminal_mm": 2.929863710755318,
+      "median_camera_deg": 0.3978491539520065,
+      "median_camera_mm": 7.4308180698469215,
+      "median_mean_flow_px": 0.034713638101100605,
+      "median_solve_p50_ms": 0.8583249991716002
+    },
+    "oracle": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.21875,
+      "paired_bootstrap_95": [
+        0.09375,
+        0.375
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 1.0,
+      "median_terminal_mm": 3.0479980566312648,
+      "median_camera_deg": 0.0,
+      "median_camera_mm": 0.0,
+      "median_mean_flow_px": 0.0,
+      "median_solve_p50_ms": 0.000300002284348011
+    }
+  },
+  "large": {
+    "fixed": {
+      "episodes": 32,
+      "successes": 2,
+      "success_rate": 0.0625,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 0,
+      "first_lock_median_if_locked": null,
+      "median_terminal_mm": 78.56880556425679,
+      "median_camera_deg": 34.86283862347693,
+      "median_camera_mm": 733.3945358291096,
+      "median_mean_flow_px": 1.8599439142627652,
+      "median_solve_p50_ms": 0.0002999986463692039
+    },
+    "anchor": {
+      "episodes": 32,
+      "successes": 28,
+      "success_rate": 0.875,
+      "paired_gain_over_fixed": 0.8125,
+      "paired_bootstrap_95": [
+        0.625,
+        0.9375
+      ],
+      "ever_locked": 30,
+      "first_lock_median_if_locked": 2.0,
+      "median_terminal_mm": 4.691830804706267,
+      "median_camera_deg": 0.433864225159464,
+      "median_camera_mm": 7.7573821602679365,
+      "median_mean_flow_px": 0.47021542358305346,
+      "median_solve_p50_ms": 0.8231499996327329
+    },
+    "motion": {
+      "episodes": 32,
+      "successes": 2,
+      "success_rate": 0.0625,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 0,
+      "first_lock_median_if_locked": null,
+      "median_terminal_mm": 78.56880556425679,
+      "median_camera_deg": 34.86283862347693,
+      "median_camera_mm": 733.3945358291096,
+      "median_mean_flow_px": 1.8599439142627652,
+      "median_solve_p50_ms": 2.98550000115938
+    },
+    "combined": {
+      "episodes": 32,
+      "successes": 27,
+      "success_rate": 0.84375,
+      "paired_gain_over_fixed": 0.78125,
+      "paired_bootstrap_95": [
+        0.59375,
+        0.9375
+      ],
+      "ever_locked": 30,
+      "first_lock_median_if_locked": 2.0,
+      "median_terminal_mm": 4.54211390476746,
+      "median_camera_deg": 0.4786746235018416,
+      "median_camera_mm": 7.849526470364436,
+      "median_mean_flow_px": 0.47268240338241024,
+      "median_solve_p50_ms": 0.8625500004200148
+    },
+    "oracle": {
+      "episodes": 32,
+      "successes": 29,
+      "success_rate": 0.90625,
+      "paired_gain_over_fixed": 0.84375,
+      "paired_bootstrap_95": [
+        0.65625,
+        1.0
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 1.0,
+      "median_terminal_mm": 3.786308031492343,
+      "median_camera_deg": 0.0,
+      "median_camera_mm": 0.0,
+      "median_mean_flow_px": 0.0,
+      "median_solve_p50_ms": 0.00030000046535860747
+    }
+  },
+  "mid_bump": {
+    "fixed": {
+      "episodes": 32,
+      "successes": 6,
+      "success_rate": 0.1875,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 0,
+      "first_lock_median_if_locked": null,
+      "median_terminal_mm": 26.92638373968109,
+      "median_camera_deg": 11.994511622749048,
+      "median_camera_mm": 223.01162179406467,
+      "median_mean_flow_px": 0.12853767087534818,
+      "median_solve_p50_ms": 0.000300002284348011
+    },
+    "anchor": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.8125,
+      "paired_bootstrap_95": [
+        0.65625,
+        0.9375
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 5.0,
+      "median_terminal_mm": 3.1463998236191513,
+      "median_camera_deg": 0.44939886164258,
+      "median_camera_mm": 7.9203661600073,
+      "median_mean_flow_px": 0.07943518873054513,
+      "median_solve_p50_ms": 0.8368999988306314
+    },
+    "motion": {
+      "episodes": 32,
+      "successes": 6,
+      "success_rate": 0.1875,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 0,
+      "first_lock_median_if_locked": null,
+      "median_terminal_mm": 26.92638373968109,
+      "median_camera_deg": 11.994511622749048,
+      "median_camera_mm": 223.01162179406467,
+      "median_mean_flow_px": 0.12853767087534818,
+      "median_solve_p50_ms": 2.7499249999891617
+    },
+    "combined": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.8125,
+      "paired_bootstrap_95": [
+        0.65625,
+        0.9375
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 5.0,
+      "median_terminal_mm": 3.0919156689780967,
+      "median_camera_deg": 0.4529792338747518,
+      "median_camera_mm": 8.331241319859819,
+      "median_mean_flow_px": 0.08170881301910202,
+      "median_solve_p50_ms": 0.8692250012245495
+    },
+    "oracle": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.8125,
+      "paired_bootstrap_95": [
+        0.65625,
+        0.9375
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 1.0,
+      "median_terminal_mm": 2.4744558143381954,
+      "median_camera_deg": 0.0,
+      "median_camera_mm": 0.0,
+      "median_mean_flow_px": 0.0,
+      "median_solve_p50_ms": 0.0002999986463692039
+    }
+  },
+  "blackout": {
+    "fixed": {
+      "episodes": 32,
+      "successes": 6,
+      "success_rate": 0.1875,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 0,
+      "first_lock_median_if_locked": null,
+      "median_terminal_mm": 27.017227336453608,
+      "median_camera_deg": 11.994511622749048,
+      "median_camera_mm": 223.01162179406467,
+      "median_mean_flow_px": 0.6064573889637126,
+      "median_solve_p50_ms": 0.000300002284348011
+    },
+    "anchor": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.8125,
+      "paired_bootstrap_95": [
+        0.65625,
+        0.9375
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 2.0,
+      "median_terminal_mm": 2.724480251895913,
+      "median_camera_deg": 0.4044348582938813,
+      "median_camera_mm": 7.710465995538255,
+      "median_mean_flow_px": 0.04696375492580414,
+      "median_solve_p50_ms": 0.43127500066475477
+    },
+    "motion": {
+      "episodes": 32,
+      "successes": 6,
+      "success_rate": 0.1875,
+      "paired_gain_over_fixed": 0.0,
+      "paired_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "ever_locked": 0,
+      "first_lock_median_if_locked": null,
+      "median_terminal_mm": 27.017227336453608,
+      "median_camera_deg": 11.994511622749048,
+      "median_camera_mm": 223.01162179406467,
+      "median_mean_flow_px": 0.6064573889637126,
+      "median_solve_p50_ms": 0.0289250010609976
+    },
+    "combined": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.8125,
+      "paired_bootstrap_95": [
+        0.6875,
+        0.9375
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 2.0,
+      "median_terminal_mm": 2.6901933920743364,
+      "median_camera_deg": 0.38395144454204705,
+      "median_camera_mm": 7.9755201483026195,
+      "median_mean_flow_px": 0.048014547689691184,
+      "median_solve_p50_ms": 0.43695000022125896
+    },
+    "oracle": {
+      "episodes": 32,
+      "successes": 32,
+      "success_rate": 1.0,
+      "paired_gain_over_fixed": 0.8125,
+      "paired_bootstrap_95": [
+        0.6867187500000003,
+        0.9375
+      ],
+      "ever_locked": 32,
+      "first_lock_median_if_locked": 1.0,
+      "median_terminal_mm": 2.530220189310836,
+      "median_camera_deg": 0.0,
+      "median_camera_mm": 0.0,
+      "median_mean_flow_px": 0.0,
+      "median_solve_p50_ms": 0.00030000046535860747
+    }
+  }
+}
